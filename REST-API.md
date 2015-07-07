@@ -7,8 +7,11 @@ Documentation of REST API request and response.
 **Method:** POST
 
 **Request:**
-email - user email address
-password - user password
+<pre>
+email
+
+password
+</pre>
 
 **Response:**
 
