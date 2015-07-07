@@ -1,1 +1,6 @@
-Welcome to the facebook_rest wiki!
+Documentation of REST API request and response.
+
+# Login
+
+# Registration
+
