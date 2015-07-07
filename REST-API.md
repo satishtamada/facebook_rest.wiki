@@ -2,13 +2,13 @@ Documentation of REST API request and response.
 
 ## Login
 
-URL: **/login**
+**URL:** /login
 
-Method: **POST**
+**Method:** **POST**
 
-Request:
+**Request:**
 
-Response:
+**Response:**
 
 
 ## Registration
