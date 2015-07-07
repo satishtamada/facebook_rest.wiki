@@ -4,7 +4,7 @@ Documentation of REST API request and response.
 
 **URL:** /login
 
-**Method:** **POST**
+**Method:** POST
 
 **Request:**
 
