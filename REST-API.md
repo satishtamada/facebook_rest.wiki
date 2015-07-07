@@ -1,6 +1,6 @@
 Documentation of REST API request and response.
 
-# Login
+## Login
 
-# Registration
+## Registration
 
