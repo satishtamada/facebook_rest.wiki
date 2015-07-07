@@ -80,3 +80,11 @@ Failed login
   }
 }
 </pre>
+
+
+## Post
+**URL:** /register
+
+**Method:** POST
+
+**Request:**
