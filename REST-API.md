@@ -83,8 +83,40 @@ Failed login
 
 
 ## Post
-**URL:** /register
+**URL:** /post
 
 **Method:** POST
 
 **Request:**
+<pre>
+email
+
+text/image source url
+</pre>
+
+**Response:**
+
+Successful login
+<pre>
+{
+  "success": true,
+  "profile": {
+    "email": "satish.tamada@gmail.com",
+    "dob": "2015-07-07T13:27:51.962Z",
+    "gender": "m",
+    "created_at": "2015-07-07T13:27:51.962Z"
+  },
+  "error": "null"
+}
+</pre>
+
+Failed login
+<pre>
+{
+  "success": false,
+  "error": {
+    "code": 101,
+    "message": "Email already existed!"
+  }
+}
+</pre>
