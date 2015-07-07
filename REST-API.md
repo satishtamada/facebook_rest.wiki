@@ -96,27 +96,21 @@ text/image source url
 
 **Response:**
 
-Successful login
+Successful post
 <pre>
 {
   "success": true,
-  "profile": {
-    "email": "satish.tamada@gmail.com",
-    "dob": "2015-07-07T13:27:51.962Z",
-    "gender": "m",
-    "created_at": "2015-07-07T13:27:51.962Z"
-  },
-  "error": "null"
+  "post": "text/image url"
 }
 </pre>
 
-Failed login
+Failed post
 <pre>
 {
   "success": false,
   "error": {
     "code": 101,
-    "message": "Email already existed!"
+    "message": "unknown error!"
   }
 }
 </pre>
