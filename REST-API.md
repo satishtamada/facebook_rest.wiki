@@ -263,3 +263,43 @@ Failed posted comment
 
 </pre>
 
+##Friends List
+**URL:** /friends_list
+
+**Method:** GET
+
+**Request:**
+<pre>
+id:
+
+email
+</pre>
+**Response:**
+<pre>
+Success friends list
+{
+  "success": "true",
+   "friends": {
+    "contacts": [
+        { "id": "",
+          "name": "",
+          "email": "",
+                },
+        { "id": "",
+          "name": " ",
+          "email": "",
+                },]
+     }
+}
+</pre>
+
+Failed friends list
+<pre>
+{
+  "success": false,
+  "error": {
+    "code": 100,
+    "message": "Please enter valid email and password!"
+  }
+}
+</pre>
