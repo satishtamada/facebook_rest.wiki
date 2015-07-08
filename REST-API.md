@@ -141,10 +141,43 @@ Add friend successful
 Add friend failed
 <pre>
 {
-  "success": "fail",
+  "success": "false",
   "error": {
     "code": "101",
     "message": "already existed!"
+  }
+}
+</pre>
+
+
+##Notification
+**URL:** /notification
+
+**Method:** GET
+
+**Request:**
+<pre>
+email
+
+id
+</pre>
+
+**Response:**
+Success notification
+<pre>
+{
+  "success": "true",
+  "Likes": "likes_count"
+  "Requests": "requests_count"
+}
+</pre>
+Failed notification
+<pre>
+{
+  "success": "false",
+  "error": {
+    "code": "100",
+    "message": "Please enter valid email and password!"
   }
 }
 </pre>
