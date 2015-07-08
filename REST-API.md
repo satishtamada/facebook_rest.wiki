@@ -233,7 +233,6 @@ id
 
 posted_id
 
-comment
 </pre>
 
 **Response:**
