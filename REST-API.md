@@ -114,3 +114,37 @@ Failed post
   }
 }
 </pre>
+
+
+## Add Friend
+**URL:** /add_friend
+
+**Method:** POST
+
+**Request:**
+<pre>
+email
+
+id
+
+friend_suggestion_id
+</pre>
+
+**Response:**
+Add friend successful
+<pre>
+{
+  "success": "true",
+  "message": "your request sent"
+}
+</pre>
+Add friend failed
+<pre>
+{
+  "success": "fail",
+  "error": {
+    "code": "101",
+    "message": "already existed!"
+  }
+}
+</pre>
