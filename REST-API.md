@@ -89,9 +89,11 @@ Failed login
 
 **Request:**
 <pre>
-email
+id
 
-text/image source url
+text
+
+image 
 </pre>
 
 **Response:**
@@ -100,7 +102,9 @@ Successful post
 <pre>
 {
   "success": true,
-  "post": "text/image url"
+  "text": "text"
+  "image":"binary data"
+
 }
 </pre>
 
@@ -123,8 +127,6 @@ Failed post
 
 **Request:**
 <pre>
-email
-
 id
 
 friend_suggestion_id
@@ -158,9 +160,8 @@ Add friend failed
 
 **Request:**
 <pre>
-email
-
 id
+
 </pre>
 
 **Response:**
@@ -192,9 +193,9 @@ Failed notification
 
 **Request:**
 <pre>
-email
 
 id
+
 </pre>
 
 **Response:**
@@ -202,17 +203,10 @@ Friend suggestion success
 <pre>
 {
   "success": "true",
-   "friends": {
-    "contacts": [
-        { "id": "",
-          "name": "",
-          "email": "",
-                },
-        { "id": "",
-          "name": " ",
-          "email": "",
-                },]
-     }
+  "friends": { 
+               "id": "",
+               "name": "",
+             }
 }
 </pre>
 
@@ -228,8 +222,8 @@ Friend suggestion fail
 </pre>
 
 
-##Posted Comments
-**URL:** /posted_comments
+##Comments
+**URL:** /comments
 
 **Method:** GET
 
@@ -243,21 +237,25 @@ comment
 </pre>
 
 **Response:**
-Success posted comment
+Success comment
 <pre>
 {
   "success": "true",
-  "message": "your post successfully posted"
+  "comment": { 
+               "id": "",
+               "name": "",
+               "comment_text":""
+             }
  }
 </pre>
 
-Failed posted comment
+Failed  comment
 <pre>
 {
   "success": "false",
   "error":  {
     "code": "103",
-    "message": "unknown error!"
+    "message": "no comments on your post"
   }
  }
 
@@ -270,26 +268,22 @@ Failed posted comment
 
 **Request:**
 <pre>
+
 id:
 
-email
 </pre>
 **Response:**
 <pre>
 Success friends list
 {
   "success": "true",
-   "friends": {
-    "contacts": [
-        { "id": "",
-          "name": "",
-          "email": "",
+   "friends": [{ "id": "",
+               "name": ""
                 },
-        { "id": "",
-          "name": " ",
-          "email": "",
-                },]
-     }
+               { "id": "",
+                 "name": " ",
+                },
+               ]
 }
 </pre>
 
