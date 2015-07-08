@@ -138,6 +138,7 @@ Add friend successful
   "message": "your request sent"
 }
 </pre>
+
 Add friend failed
 <pre>
 {
@@ -171,6 +172,7 @@ Success notification
   "Requests": "requests_count"
 }
 </pre>
+
 Failed notification
 <pre>
 {
@@ -181,3 +183,83 @@ Failed notification
   }
 }
 </pre>
+
+
+##Friend suggestion
+**URL:** /friend_suggestion
+
+**Method:** GET
+
+**Request:**
+<pre>
+email
+
+id
+</pre>
+
+**Response:**
+Friend suggestion success
+<pre>
+{
+  "success": "true",
+   "friends": {
+    "contacts": [
+        { "id": "",
+          "name": "",
+          "email": "",
+                },
+        { "id": "",
+          "name": " ",
+          "email": "",
+                },]
+     }
+}
+</pre>
+
+Friend suggestion fail
+<pre>
+{
+  "success": "false",
+  "error": {
+    "code": "102",
+    "message": "No friends available!"
+  }
+}
+</pre>
+
+
+##Posted Comments
+**URL:** /posted_comments
+
+**Method:** GET
+
+**Request:**
+<pre>
+id
+
+posted_id
+
+comment
+</pre>
+
+**Response:**
+Success posted comment
+<pre>
+{
+  "success": "true",
+  "message": "your post successfully posted"
+ }
+</pre>
+
+Failed posted comment
+<pre>
+{
+  "success": "false",
+  "error":  {
+    "code": "103",
+    "message": "unknown error!"
+  }
+ }
+
+</pre>
+
