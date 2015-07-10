@@ -102,9 +102,14 @@ Successful post
 <pre>
 {
   "success": true,
-  "text": "text"
-  "image":"binary data"
-
+  "by": "Ravi Tamada",
+  "post": {
+    "id": 100,
+    "text": "Meeting my old friends",
+    "image": "http://localhost:8080/facebook_rest/image/imagname.png",
+    "width": 500,
+    "height": 340
+  }
 }
 </pre>
 
