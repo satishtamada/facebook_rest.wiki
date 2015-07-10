@@ -108,7 +108,8 @@ Successful post
     "text": "Meeting my old friends",
     "image": "http://localhost:8080/facebook_rest/image/imagname.png",
     "width": 500,
-    "height": 340
+    "height": 340,
+    "created_at": "2015-07-07T13:27:51.962Z"
   }
 }
 </pre>
