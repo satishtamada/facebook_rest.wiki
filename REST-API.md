@@ -235,7 +235,6 @@ Friend suggestion fail
 
 **Request:**
 <pre>
-id
 
 post_id
 
