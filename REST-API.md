@@ -229,6 +229,8 @@ Friend suggestion fail
 
 
 ##Comments
+Getting comments of a feed post.
+
 **URL:** /comments
 
 **Method:** GET
@@ -284,6 +286,8 @@ Failed  comment
 </pre>
 
 ##Friends List
+Getting list of friends of logged in user
+
 **URL:** /friends_list
 
 **Method:** GET
