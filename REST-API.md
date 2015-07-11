@@ -231,7 +231,7 @@ Friend suggestion fail
 ##Comments
 Getting comments of a feed post.
 
-**URL:** /comments
+**URL:** post/comments
 
 **Method:** GET
 
