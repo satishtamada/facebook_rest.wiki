@@ -237,7 +237,7 @@ Friend suggestion fail
 <pre>
 id
 
-posted_id
+post_id
 
 </pre>
 
