@@ -2,7 +2,7 @@ Documentation of REST API request and response.
 
 ## Login
 
-**URL:** /login
+**URL:** /user/login
 
 **Method:** POST
 
@@ -43,7 +43,7 @@ Failed login
 
 
 ## Registration
-**URL:** /register
+**URL:** /user/register
 
 **Method:** POST
 
@@ -83,7 +83,7 @@ Failed login
 
 
 ## Post
-**URL:** /post
+**URL:** /feed/create
 
 **Method:** POST
 
