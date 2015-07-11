@@ -245,13 +245,31 @@ post_id
 Success comment
 <pre>
 {
-  "success": "true",
-  "comment": { 
-               "id": "",
-               "name": "",
-               "comment_text":""
-             }
- }
+  "success": true,
+  "comments": [
+    {
+      "id": 0,
+      "user_id": 0,
+      "username": "satish",
+      "comment": "Nice post",
+      "created_at": "2015-07-11T17:37:34.775Z"
+    },
+    {
+      "id": 0,
+      "user_id": 0,
+      "username": "satish",
+      "comment": "Nice post",
+      "created_at": "2015-07-11T17:37:34.776Z"
+    },
+    {
+      "id": 0,
+      "user_id": 0,
+      "username": "satish",
+      "comment": "Nice post",
+      "created_at": "2015-07-11T17:37:34.777Z"
+    }
+  ]
+}
 </pre>
 
 Failed  comment
