@@ -23,6 +23,7 @@ Successful login
     "email": "satish.tamada@gmail.com",
     "dob": "2015-07-07T13:27:51.962Z",
     "gender": "m",
+    "apikey": "c4f615c2796c42aa8b2435cc61c0772c"
     "created_at": "2015-07-07T13:27:51.962Z"
   },
   "error": "null"
@@ -34,7 +35,7 @@ Failed login
 {
   "success": false,
   "error": {
-    "code": 100,
+    "code": 101,
     "message": "Please enter valid email and password!"
   }
 }
@@ -64,6 +65,7 @@ Successful login
     "email": "satish.tamada@gmail.com",
     "dob": "2015-07-07T13:27:51.962Z",
     "gender": "m",
+    "apikey": "5ced05462a1b47259ff58bb36b35cc90"
     "created_at": "2015-07-07T13:27:51.962Z"
   },
   "error": "null"
@@ -75,7 +77,7 @@ Failed login
 {
   "success": false,
   "error": {
-    "code": 101,
+    "code": 100,
     "message": "Email already existed!"
   }
 }
@@ -119,7 +121,7 @@ Failed post
 {
   "success": false,
   "error": {
-    "code": 102,
+    "code": 111,
     "message": "unknown error!"
   }
 }
@@ -127,7 +129,7 @@ Failed post
 
 
 ## Add Friend
-**URL:** /add_friend
+**URL:** friend/add_friend
 
 **Method:** POST
 
