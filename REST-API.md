@@ -330,7 +330,7 @@ Failed  comment
 ##Likes
 Getting likes of a feed post.
 
-**URL:** post/comments
+**URL:** post/like
 
 **Method:** GET
 
