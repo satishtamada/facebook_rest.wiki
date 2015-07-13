@@ -42,7 +42,6 @@ Failed login
 </pre>
 
 
-
 ## Registration
 **URL:** /user/register
 
@@ -128,6 +127,46 @@ Failed post
 </pre>
 
 
+##Friends List
+Getting list of friends of logged in user
+
+**URL:** /friends_list
+
+**Method:** GET
+
+**Request:**
+<pre>
+
+id:
+
+</pre>
+**Response:**
+<pre>
+Success friends list
+{
+  "success": "true",
+   "friends": [{ "id": "",
+               "name": ""
+                },
+               { "id": "",
+                 "name": " ",
+                },
+               ]
+}
+</pre>
+
+Failed friends list
+<pre>
+{
+  "success": false,
+  "error": {
+    "code": 100,
+    "message": "Please enter valid email and password!"
+  }
+}
+</pre>
+
+
 ## Add Friend
 **URL:** friend/add_friend
 
@@ -156,39 +195,6 @@ Add friend failed
   "error": {
     "code": "101",
     "message": "already existed!"
-  }
-}
-</pre>
-
-
-##Notification
-**URL:** /notification
-
-**Method:** GET
-
-**Request:**
-<pre>
-id
-
-</pre>
-
-**Response:**
-Success notification
-<pre>
-{
-  "success": "true",
-  "Likes": "likes_count"
-  "Requests": "requests_count"
-}
-</pre>
-
-Failed notification
-<pre>
-{
-  "success": "false",
-  "error": {
-    "code": "100",
-    "message": "Please enter valid email and password!"
   }
 }
 </pre>
@@ -225,6 +231,39 @@ Friend suggestion fail
   "error": {
     "code": "102",
     "message": "No friends available!"
+  }
+}
+</pre>
+
+
+##Notification
+**URL:** /notification
+
+**Method:** GET
+
+**Request:**
+<pre>
+id
+
+</pre>
+
+**Response:**
+Success notification
+<pre>
+{
+  "success": "true",
+  "Likes": "likes_count"
+  "Requests": "requests_count"
+}
+</pre>
+
+Failed notification
+<pre>
+{
+  "success": "false",
+  "error": {
+    "code": "100",
+    "message": "Please enter valid email and password!"
   }
 }
 </pre>
@@ -287,41 +326,52 @@ Failed  comment
 
 </pre>
 
-##Friends List
-Getting list of friends of logged in user
 
-**URL:** /friends_list
+##Likes
+Getting likes of a feed post.
+
+**URL:** post/comments
 
 **Method:** GET
 
 **Request:**
 <pre>
 
-id:
+post_id
 
 </pre>
+
 **Response:**
+Success likes
 <pre>
-Success friends list
 {
-  "success": "true",
-   "friends": [{ "id": "",
-               "name": ""
-                },
-               { "id": "",
-                 "name": " ",
-                },
-               ]
+  "success": true,
+  "no_likes":0,
+  "liked_by": [
+    {
+      "username": "satish",
+      "created_at": "2015-07-11T17:37:34.775Z"
+    },
+    {
+      "username": "satish",
+      "created_at": "2015-07-11T17:37:34.775Z"
+    },
+    {
+      "username": "satish",
+      "created_at": "2015-07-11T17:37:34.775Z"
+    }
+  ]
 }
 </pre>
 
-Failed friends list
+Failed  likes
 <pre>
 {
-  "success": false,
-  "error": {
-    "code": 100,
-    "message": "Please enter valid email and password!"
+  "success": "false",
+  "error":  {
+    "code": "104",
+    "no_of_like": ""
   }
-}
+ }
+
 </pre>
