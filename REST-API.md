@@ -49,9 +49,15 @@ Failed login
 
 **Request:**
 <pre>
+name
+
 email
 
 password
+
+dob
+
+gender
 </pre>
 
 **Response:**
