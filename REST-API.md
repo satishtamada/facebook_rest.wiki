@@ -241,6 +241,73 @@ Friend suggestion fail
 }
 </pre>
 
+## Add Friend
+**URL:** friend/add_friend
+
+**Method:** POST
+
+**Request:**
+<pre>
+id
+
+friend_suggestion_id
+</pre>
+
+**Response:**
+Add friend successful
+<pre>
+{
+  "success": "true",
+  "message": "your request sent"
+}
+</pre>
+
+Add friend failed
+<pre>
+{
+  "success": "false",
+  "error": {
+    "code": "101",
+    "message": "already existed!"
+  }
+}
+</pre>
+
+
+##Friend requests
+**URL:** /friend_requests
+
+**Method:** GET
+
+**Request:**
+<pre>
+
+id
+
+</pre>
+
+**Response:**
+Friend requests success
+<pre>
+{
+  "success": "true",
+ "friends": [
+        {
+            "username": "AndriodHive",
+            "id": 141,
+            "profile_image": "http://192.168.0.102:8080/facebook_rest/images/profileImages/20150920035524.jpg"
+        }
+    ]
+}
+</pre>
+
+Friend requests fail
+<pre>
+{
+  "success": "true",
+  "friends": []
+}
+</pre>
 
 ##Notification
 **URL:** /notification
